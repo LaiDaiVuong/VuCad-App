@@ -13,7 +13,7 @@
 
 ---
 
-![Giao diện VuCad 2027](GiaoDien.png)
+![Giao diện VuCad 2027](GiaoDien.jpg)
 
 **VuCad 2027** là phần mềm CAD 2D chạy native trên Windows, sử dụng tăng tốc phần cứng **GPU DirectX 12** với độ chính xác tọa độ kép **`f64`** — mang lại trải nghiệm pan/zoom mượt mà ngay cả trên các bản vẽ kỹ thuật, kiến trúc, cơ khí hay hạ tầng tọa độ lớn (VN-2000).
 
@@ -40,10 +40,10 @@
   - Hệ thống **OSNAP** (`END`, `MID`, `CEN`, `QUA`, `INT`, `PER`, `NOD`), **OTrack**, Grip Editing kéo chỉnh trực tiếp điểm nút và quét chọn Window / Crossing.
   - Hỗ trợ nhập tọa độ (`x,y`, `@dx,dy`, `dist<góc`), Dynamic Input ngay tại con trỏ chuột, Ortho (`F8`), Polar (`F10`), Grid (`F7`), Snap (`F9`).
 - **🛠️ Hệ Thống Lệnh CAD Quen Thuộc**
-  - **Vẽ hình:** `L`, `PL`, `C` (`2P`/`3P`/`Ttr`), `A`, `REC` (nhập chiều ngang/Tab sang chiều dọc/`@x,y`), `POL` (nội tiếp/ngoại tiếp/cạnh), `EL`, `H` (tô vật liệu với nhiều mẫu Hatch & bảng tùy chỉnh riêng), `XL`.
-  - **Hiệu chỉnh:** `M`, `CO`, `RO`, `MI`, `SC`, `O`, `TR`, `EX`, `F` (`Radius`/`Polyline`/`Trim`), `CHA`, `BR`, `J`, `AR` (`Path`/`Rect`/`Polar`), `E`, `X`, `MA`.
-  - **Ghi chú & Kích thước:** `T`, `MT` (nhập trực tiếp trên bản vẽ), `DLI`, `DAL`, `DAN`, `DRA`, `DDI`, `DCO`, `DBA`, `D` (quản lý DimStyle), `B` / `I` (tạo & chèn Block).
-  - **Quản lý Layer & Tiện ích:** `LA`, `LAYFRZ`, `LAYLCK`, `LAYMCUR`, `LAYMCH`, `LAYUNISO`, `LAYTHW`, `LAYULK`, `QSELECT`, `DI`, `AA`, `ZE`, `U`, `REDO`.
+  - **Vẽ hình:** `L`, `PL`, `C` (`2P`/`3P`/`Ttr`), `A`, `REC` (nhập chiều ngang/Tab sang chiều dọc/`@x,y`), `POL` (nội tiếp/ngoại tiếp/cạnh), `EL`, `H` (tô vật liệu với nhiều mẫu Hatch & bảng tùy chỉnh riêng), `XL`, `PO` (`POINT`).
+  - **Hiệu chỉnh:** `M`, `CO`, `RO`, `MI`, `SC`, `O`, `TR`, `EX`, `F` (`Radius`/`Polyline`/`Trim`), `CHA`, `BR`, `J`, `AR` (`Path`/`Rect`/`Polar`), `E`, `X`, `MA`, `DIV` (`DIVIDE`), `ME` (`MEASURE`).
+  - **Ghi chú & Kích thước:** `T`, `MT` (nhập trực tiếp trên bản vẽ), `DLI`, `DAL`, `DAN`, `DRA`, `DDI`, `DCO`, `DBA`, `D` (quản lý DimStyle), `B` / `I` (tạo & chèn Block), `DDPT` (`DDPTYPE`).
+  - **Quản lý Layer & Tiện ích:** `LA`, `LAYFRZ`, `LAYLCK`, `LAYMCUR`, `LAYMCH`, `LAYUNISO`, `LAYTHW`, `LAYULK`, `QSELECT`, `OP` (`OPTIONS`), `OS`, `DI`, `AA`, `ZE`, `U`, `REDO`.
 - **🎨 Giao Diện Tối Chuẩn CAD — Song Ngữ `VIE / ENG`**
   - Ribbon trực quan, thanh lệnh nổi có gợi ý tự động, Bảng Thuộc Tính (`Ctrl+1`), tự động khóa nền tối độ tương phản cao trên cả Windows Dark Mode và Light Mode.
 
