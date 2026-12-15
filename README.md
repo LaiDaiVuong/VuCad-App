@@ -69,10 +69,11 @@
   - Kiểm tra độ kín khối in 3D (`CHECK3D`: watertight, manifold, overhang, diện tích tiếp xúc bàn in).
 - **🤖 Tích Hợp Trợ Lý AI (Google Antigravity + Local MCP Server)**
   - Ghim cửa sổ AI song song ngay trong giao diện với nút **AI** trên thanh tiêu đề (Windows); hỗ trợ **40 công cụ MCP** vẽ 2D, 3D CAD, điêu khắc **3D Organic** và kiểm tra xoay toàn bộ góc nhìn (`inspect_3d_views`) kèm **3 bộ skill** đi kèm sẵn trong bộ cài.
-- **⚡ Hiệu Năng GPU DirectX 12 Mượt Mà & Bắt Điểm Chính Xác**
-  - Dựng hình trực tiếp bằng GPU, lưới vô hạn 2D/3D, nét đứt shader (`DASHED`, `CENTER`, `HIDDEN`, `DASHDOT`, ...), độ chính xác **`f64`** không rung giật trên bản vẽ tọa độ lớn.
+- **⚡ Hiệu Năng GPU Mượt Mà & Bắt Điểm Chính Xác**
+  - Dựng hình trực tiếp bằng GPU (`DirectX 12` trên Windows; `Vulkan`/`OpenGL` trên Linux), hỗ trợ font tiếng Việt động chuẩn dấu trên Ubuntu/Linux, lưới vô hạn 2D/3D, nét đứt shader (`DASHED`, `CENTER`, `HIDDEN`, `DASHDOT`, ...), độ chính xác **`f64`** không rung giật trên bản vẽ tọa độ lớn.
   - Hệ thống **OSNAP** (`END`, `MID`, `CEN`, `QUA`, `INT`, `PER`, `NOD`), **OTrack**, Grip Editing, Dynamic Input, Ortho (`F8`), Polar (`F10`), Grid (`F7`), Snap (`F9`).
-- **🛠️ Hệ Thống Lệnh CAD Quen Thuộc & Giao Diện Song Ngữ `VIE / ENG`**
+- **🛠️ Hệ Thống Lệnh CAD Quen Thuộc & Giao Diện Thuần Việt Tối Giản (`VIE / ENG`)**
+  - Giao diện tiếng Việt tinh gọn (hiển thị tên tiếng Anh qua tooltip khi rê chuột), hỗ trợ chuyển nhanh `VIE / ENG`; đo bán kính (`DRA`) & đường kính (`DDI`) khi kéo ra mặc định có nét gạch ngang đặt chữ ở trên.
   - **Vẽ:** `L`, `PL`, `C`, `A`, `REC`, `POL`, `EL`, `H`, `XL`, `PO` (`POINT`).
   - **Hiệu chỉnh:** `M`, `CO`, `RO`, `MI`, `SC`, `O`, `TR`, `EX`, `F`, `CHA`, `BR`, `J`, `AR`, `E`, `X`, `MA`, `DIV`, `ME`.
   - **Ghi chú & Quản lý:** `T`, `MT`, `DLI`, `DAL`, `DAN`, `DRA`, `DDI`, `DCO`, `DBA`, `D`, `B`, `I`, `DDPT`, `LA`, `QSELECT`, `OP`, `OS`, `ZE`, `U`, `REDO`.
