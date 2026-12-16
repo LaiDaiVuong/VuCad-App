@@ -7,15 +7,15 @@
 **Nhẹ, mượt trên GPU (`DirectX 12` / `Vulkan` / `OpenGL`) • Đọc & ghi trực tiếp `.dwg` (2000–2027) • Dựng khối 3D & Điêu khắc 3D Organic • Xuất In 3D (`.stl` / `.3mf` / `.obj`) • Tích hợp AI MCP • Song ngữ Việt / Anh**
 
 [![Tải Về Windows x64](https://img.shields.io/badge/Tải%20Về%20Windows%20x64-Setup%20.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-Setup-x64.exe)
-[![Tải Về Linux DEB](https://img.shields.io/badge/Tải%20Về%20Linux%20x64-Ubuntu%2FDebian%20.deb-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/vucad-2027_0.4.0_amd64.deb)
-[![Tải Về Linux TAR.GZ](https://img.shields.io/badge/Tải%20Về%20Linux%20x64-Universal%20.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-0.4.0-linux-x64.tar.gz)
-[![Phiên Bản Mới Nhất](https://img.shields.io/badge/Phiên%20Bản-v0.4.0%20Releases-24292F?style=for-the-badge&logo=github)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest)
+[![Tải Về Linux DEB](https://img.shields.io/badge/Tải%20Về%20Linux%20x64-Ubuntu%2FDebian%20.deb-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/vucad-2027_0.4.1_amd64.deb)
+[![Tải Về Linux TAR.GZ](https://img.shields.io/badge/Tải%20Về%20Linux%20x64-Universal%20.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-0.4.1-linux-x64.tar.gz)
+[![Phiên Bản Mới Nhất](https://img.shields.io/badge/Phiên%20Bản-v0.4.1%20Releases-24292F?style=for-the-badge&logo=github)](https://github.com/LaiDaiVuong/VuCad-App/releases/latest)
 
 </div>
 
 ---
 
-### 🖼️ Giao Diện Phần Mềm (`v0.4.0`)
+### 🖼️ Giao Diện Phần Mềm (`v0.4.1`)
 
 **Chế độ 3D Modeling (Dựng khối đặc, Booleans CSG, Shaded GPU & Gizmo 3 trục)**
 ![Giao diện VuCad 2027 - Chế độ 3D Modeling](GiaoDien/1.png)
@@ -29,11 +29,11 @@
 
 ## 📥 Tải Về & Cài Đặt Nhanh (Windows & Linux)
 
-| Hệ điều hành | Gói cài đặt | Tải trực tiếp (`v0.4.0`) |
+| Hệ điều hành | Gói cài đặt | Tải trực tiếp (`v0.4.1`) |
 | --- | --- | --- |
 | **Windows 10 / 11 (x64)** | Bộ cài chuẩn (`Setup .exe`, ~8,5 MB) | [**VuCad-2027-Setup-x64.exe**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-Setup-x64.exe) |
-| **Linux — Ubuntu / Debian / Mint (x64)** | Gói `.deb` (`amd64`, ~12,6 MB) | [**vucad-2027_0.4.0_amd64.deb**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/vucad-2027_0.4.0_amd64.deb) |
-| **Linux — Fedora / Arch / Đa distro (x64)** | Gói `.tar.gz` kèm `install.sh` (~12,6 MB) | [**VuCad-2027-0.4.0-linux-x64.tar.gz**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-0.4.0-linux-x64.tar.gz) |
+| **Linux — Ubuntu / Debian / Mint (x64)** | Gói `.deb` (`amd64`, ~12,6 MB) | [**vucad-2027_0.4.1_amd64.deb**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/vucad-2027_0.4.1_amd64.deb) |
+| **Linux — Fedora / Arch / Đa distro (x64)** | Gói `.tar.gz` kèm `install.sh` (~12,6 MB) | [**VuCad-2027-0.4.1-linux-x64.tar.gz**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest/download/VuCad-2027-0.4.1-linux-x64.tar.gz) |
 
 > Xem toàn bộ danh sách file tại trang [**Releases**](https://github.com/LaiDaiVuong/VuCad-App/releases/latest). Cả bộ cài Windows và Linux đều đóng gói sẵn **3 bộ Skill AI** (`vucad-drafting`, `vucad-3d-print-engineering`, `vucad-3d-organic`) tự động cài sang `~/.gemini/config/skills/`.
 
@@ -45,19 +45,19 @@
 ### Linux (x86_64)
 - **Ubuntu / Debian / Linux Mint (`.deb`)**:
   ```bash
-  sudo apt install ./vucad-2027_0.4.0_amd64.deb
+  sudo apt install ./vucad-2027_0.4.1_amd64.deb
   ```
 - **Fedora / Arch / Các distro Linux khác (`.tar.gz`)**:
   ```bash
-  tar -xzf VuCad-2027-0.4.0-linux-x64.tar.gz
-  cd VuCad-2027-0.4.0-linux-x64
+  tar -xzf VuCad-2027-0.4.1-linux-x64.tar.gz
+  cd VuCad-2027-0.4.1-linux-x64
   ./install.sh
   ```
   *(Chạy `./install.sh` để cài theo user vào `~/.local`, hoặc `sudo ./install.sh` để cài toàn hệ thống vào `/usr/local`; tự động thêm menu ứng dụng, nhận diện file `.dwg/.dxf/.dwt` và chép 3 bộ skill vào `~/.gemini/config/skills/`.)*
 
 ---
 
-## ✨ Tính Năng Nổi Bật (`v0.4.0`)
+## ✨ Tính Năng Nổi Bật (`v0.4.1`)
 
 - **📂 Tương Thích Cao Với AutoCAD & In 3D (`.dwg` / `.dxf` / `.dwt` / `.stl` / `.3mf` / `.obj`)**
   - Đọc và lưu trực tiếp file nhị phân **`.dwg`** từ phiên bản **2000 đến 2027 (`AC1015` → `AC1032`)**.
